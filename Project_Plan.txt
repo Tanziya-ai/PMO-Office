@@ -1,0 +1,15 @@
+PMO PROJECT PLAN
+ 
+Project Name: PMO Office
+ 
+Objective:
+Centralized project management using GitHub.
+ 
+Tasks:
+1. Create repository.
+2. Maintain inventory.
+3. Prepare project plan.
+4. Commit changes.
+5. Push updates to GitHub.
+ 
+Status: In Progress
